@@ -1,15 +1,16 @@
 # Painel Fundamentalista B3
 
 Saúde financeira das empresas abertas brasileiras, de 2016 a 2025 nas análises setoriais e desde 2010 no modelo de crédito, a partir dos
-dados públicos da CVM e do Banco Central: **rentabilidade, endividamento, risco de
+dados públicos da CVM, do Banco Central e da ANBIMA: **rentabilidade, endividamento, risco de
 crédito e crescimento, por setor e por empresa**, com cada grupo econômico contado
 uma única vez.
 
 O projeto vai do dado bruto à decisão: Python baixa e organiza os arquivos da CVM,
 o DuckDB monta as tabelas de análise com dezenas de conferências automáticas, um
 **modelo de risco de crédito validado fora do período** dá a cada empresa uma
-probabilidade de pedir recuperação em 12 meses, e o Power BI e um relatório Excel
-mostram o resultado.
+probabilidade de pedir recuperação em 12 meses, os **preços de mercado das debêntures**
+(ANBIMA) testam essa probabilidade contra a opinião de quem negocia a dívida, e o Power BI e
+um relatório Excel mostram o resultado.
 
 **Nesta página:** o [painel em PDF](painel_fundamentalista_b3.pdf) e o
 [relatório Excel](analise_setorial.xlsx), com o resumo por setor e ano.
@@ -26,6 +27,7 @@ mostram o resultado.
 |---|---|
 | **Quais empresas um gestor de crédito deve acompanhar hoje, e com que prioridade?** | **Risco de Crédito** |
 | **A probabilidade de default do modelo bate com o que aconteceu?** | **Risco de Crédito** |
+| **Esta debênture paga o risco que carrega? Onde o mercado e o modelo discordam?** | **Debêntures** |
 | Quais setores estão mais alavancados e quem fica apertado com os juros? | Endividamento e Risco |
 | Que empresas mostram sinais de risco de crédito antes de pedir recuperação judicial? | Risco de Crédito · Endividamento e Risco · Recuperação Judicial |
 | Quanto as empresas rendem sobre o capital dos sócios, e quanto do lucro vira caixa? | Rentabilidade e Caixa |
@@ -46,6 +48,12 @@ Dos **15 pedidos de recuperação** de companhias abertas não financeiras entre
 
 **Hoje, 123 empresas estão em alerta.**
 Entre as 466 não financeiras com balanço entregue nos últimos 18 meses: **12** em Evitar / reduzir, **38** em Acompanhar de perto e **73** em Monitorar. Muitas das notas 7 são empresas pequenas, já reestruturadas e sem dívida negociável relevante. Com o filtro de porte do painel em médias e grandes (receita acima de R$ 500 milhões), sobram **2**, **14** e **36**: as que cabem numa carteira de crédito.
+
+**O mercado de debêntures concorda com o modelo.**
+O modelo foi feito só com balanços e eventos da CVM, sem nenhum preço. Mesmo assim, nas debêntures DI+ da ANBIMA (27/11/2026), o spread mediano sobe a cada nota: **DI + 0,65%** na nota 2, **0,67%** na 3, **1,27%** na 4 e **1,85%** na 5. A correlação de postos entre a PD e o spread é de **0,55** em 503 séries. Na nota 4, o mercado paga 1,27% ao ano para uma perda esperada de 0,35% (PD × LGD de 60%): o excedente paga liquidez, prazo e a incerteza do próprio modelo. As **18 debêntures** de emissoras que já estão em recuperação (Aeris, Casas Bahia, GPA, Braskem, Oncoclínicas, Raízen) eram de empresas que o modelo tinha nas notas 5 a 7, e hoje são negociadas entre **12% e 62% do par**.
+
+**Onde mercado e modelo discordam, está o trabalho do analista.**
+De 1.062 debêntures com PD, 96 têm algum sinal de atenção. Em **47**, o mercado vê um risco que o modelo não vê: empresas alavancadas (Aegea e Equipav, Simpar pela Vamos, Armac) pagam DI + 4% a 10% com nota 4, e CSN, Hapvida e Viveo são negociadas entre 49% e 71% do par. O padrão aponta os pontos cegos do modelo: dívida concentrada na holding, necessidade de refinanciamento e o atraso do balanço anual. No sentido contrário, em **19**, o modelo vê um risco que o mercado não paga: AXIA (Eletrobras), Comgás e Compass e Algar, com nota 5 e spread abaixo de DI + 1%. São utilities e infraestrutura regulada, cuja alavancagem estrutural o Z″ lê como fragilidade, e as PDs ficam entre 0,76% e 0,83%, logo acima do corte. Em **7**, o spread não cobre a perda esperada: Usiminas (nota 6) e Metrô SP, estatal com apoio do Estado que o modelo não enxerga.
 
 **O total da bolsa é concentrado.**
 Em 2025, as empresas não financeiras somaram **R$ 4,64 tri** de receita e margem líquida de **5,3%**. A Petrobras respondeu por **44%** do lucro, e as 10 maiores, por **79%**. Sem a Petrobras, a margem cai para **3,4%**. A margem da empresa mediana foi de **5,0%**.
@@ -75,7 +83,7 @@ O ROE agregado das financeiras ficou entre **10,6% (2020, pandemia)** e **16,5% 
 | ![Visão Geral](imagens/visao_geral.png) **Visão Geral** | ![Crescimento](imagens/crescimento.png) **Crescimento** |
 | ![Rentabilidade e Caixa](imagens/rentabilidade_caixa.png) **Rentabilidade e Caixa** | ![Bancos e Financeiras](imagens/bancos_financeiras.png) **Bancos e Financeiras** |
 | ![Recuperação Judicial](imagens/recuperacao_judicial.png) **Recuperação Judicial** | ![Resultados Trimestrais](imagens/resultados_trimestrais.png) **Resultados Trimestrais** |
-| ![Ficha da Empresa](imagens/ficha_empresa.png) **Ficha da Empresa** | |
+| ![Debêntures](imagens/debentures.png) **Debêntures** | ![Ficha da Empresa](imagens/ficha_empresa.png) **Ficha da Empresa** |
 
 ## Páginas do painel
 
@@ -91,6 +99,7 @@ O ROE agregado das financeiras ficou entre **10,6% (2020, pandemia)** e **16,5% 
 | Rentabilidade e Caixa | ROE agregado e da empresa mediana, ROE por setor, caixa operacional × lucro × fluxo de caixa livre |
 | Bancos e Financeiras | Lucro, ROE agregado e mediano, e as 10 financeiras com maior lucro |
 | **Risco de Crédito** | Lista de acompanhamento de hoje por faixa de ação, com PD, motivo, dívida vencendo em 12 meses e porte; escala de notas (PD prevista × taxa observada, com intervalo de 95%); acertos e erros dos pedidos dos últimos 18 meses, com o tempo em alerta antes do pedido |
+| **Debêntures** | O mercado concorda com o modelo? Spread DI+ mediano × perda esperada por nota; debêntures com sinal de atenção, do mais grave ao menos grave, com PD, spread, preço (% do par), prazo e situação de recuperação hoje |
 
 O [relatório Excel](analise_setorial.xlsx) traz o resumo por setor e ano com as mesmas regras do painel, a base por empresa e um dicionário de colunas.
 
@@ -107,6 +116,7 @@ O [relatório Excel](analise_setorial.xlsx) traz o resumo por setor e ano com as
 | CVM: FRE | Formulário de Referência: acionistas e participações (para a regra de controle) |
 | CVM: IPE | Fatos relevantes e comunicados (para datar pedidos de recuperação judicial e extrajudicial, que são os eventos de default do modelo de crédito) |
 | Banco Central: SGS 433 | IPCA mensal (correção pela inflação) |
+| ANBIMA: mercado secundário de debêntures | Taxa indicativa, preço (PU e % do par) e duration de cerca de 1.260 debêntures por dia útil (DI+, % do DI, IPCA+, prefixadas) |
 
 ### Cada grupo econômico contado uma vez
 
@@ -198,6 +208,55 @@ A lista de alerta (nota 5 ou pior) captura **85%** dos pedidos com **27%** dos b
 
 **Acertos e erros recentes.** Para cada pedido dos últimos 18 meses, o painel usa o **último balanço entregue antes do pedido**, e não o balanço mais recente: Raízen e Estrela entregaram a DFP depois do pedido, e o balanço atual já mostraria a empresa em recuperação. "Em alerta desde" é o primeiro balanço da sequência ininterrupta com nota 5 ou pior.
 
+### Debêntures: o mercado concorda com o modelo?
+
+**Pergunta.** Esta debênture paga o risco que carrega? O modelo de crédito nunca viu um preço; o mercado secundário de debêntures resume a opinião de quem negocia a dívida. Comparar as duas visões valida o modelo de forma independente e mostra onde ele falha.
+
+**Dados.** O arquivo diário da ANBIMA, com taxa indicativa, PU, % do PU par e duration de **1.261 debêntures de 389 emissoras** (27/11/2026). Cada arquivo baixado é guardado, e o banco acumula o histórico.
+
+**Ligação debênture → empresa.** O arquivo traz só o nome da emissora, sem CNPJ. A ligação é feita em camadas, da mais segura para a menos segura:
+
+| Camada | Regra | Exemplo |
+|---|---|---|
+| Manual | Lista revisada, com a justificativa de cada linha | Eletrobras → AXIA Energia; BK Brasil → Zamp; 3R → Brava |
+| Exato | Nome igual depois de normalizar (sem acento, sem "S/A", COMPANHIA = CIA) | COMPANHIA SIDERÚRGICA NACIONAL = CIA SIDERURGICA NACIONAL |
+| Parte | O nome principal ou a sigla final é igual a um nome da CVM | "... DE SP - SABESP" → SABESP |
+| Aproximado | Mesmas palavras, na mesma ordem, aceitando só abreviações | TRANS. = TRANSMISSORA; S.P. = SAO PAULO |
+
+Uma palavra realmente diferente **impede** a ligação: Equatorial Piauí não é ligada à Equatorial Pará, nem a Energisa Mato Grosso do Sul à Energisa Mato Grosso. São empresas irmãs, com balanços próprios, e ligar uma à outra daria à debênture a PD de outra pessoa jurídica. Resultado: **85% das séries** ligadas a empresas da CVM; quase todo o resto são SPEs e subsidiárias sem registro.
+
+**PD própria ou do grupo.** Controladas que estão dentro do consolidado de outra empresa da base (Comgás na Cosan, Vamos na Simpar, RGE na CPFL) ficam fora do modelo, para a mesma dívida não contar duas vezes; o default delas já conta como evento do grupo. Para as debêntures dessas controladas vale a PD da controladora, subindo até 3 níveis na cadeia de controle e identificada em cada linha. Assim, **1.062 debêntures (84%) de 251 emissoras** têm PD: 648 com PD própria e 414 com a do grupo.
+
+**Spread e perda esperada.** Nas debêntures DI+, a taxa indicativa já é o spread de crédito sobre o DI. A perda esperada é a PD de 12 meses × LGD de **60%** (premissa de mercado para dívida sem garantia real, com recuperação de cerca de 40%). A diferença é o **spread excedente**: o que sobra para pagar liquidez, prazo e a incerteza do modelo.
+
+**Situação de hoje.** Uma emissora é tratada como "em default" quando tem uma recuperação judicial ou extrajudicial **aberta na data do arquivo da ANBIMA**, e não só na entrega do último balanço. Braskem, Casas Bahia e Aeris entregaram o balanço antes de pedir recuperação; o que vale para a decisão de hoje é a situação de hoje.
+
+**Sinais, do mais grave ao menos grave:**
+
+| Grau | Sinal | Regra | Debêntures |
+|---|---|---|---|
+| 1 | Em default | Emissora em recuperação hoje | 18 |
+| 2 | Mercado e modelo veem risco alto | Preço em estresse **e** nota 5 ou pior | 5 |
+| 3 | Mercado vê risco que o modelo não vê | Preço em estresse com nota 4 ou melhor | 47 |
+| 4 | Spread não cobre a perda esperada | Spread DI+ menor que PD × LGD | 7 |
+| 5 | Modelo vê risco que o mercado não paga | Nota 5 ou pior e spread abaixo de DI + 1% | 19 |
+| — | PD desatualizada | Último balanço 2 anos ou mais atrás, sem controladora (incorporadas) | 18 |
+| — | Coerente | O resto | 948 |
+
+Preço em estresse: nas DI+ e % do DI, abaixo de **90% do par** ou spread a partir de **DI + 4%**; nas IPCA+ e prefixadas, abaixo de **70% do par**, porque o preço desses papéis também cai quando os juros sobem.
+
+**Spread mediano das DI+ por nota** (sem as emissoras em recuperação):
+
+| Nota | Séries | Spread mediano (DI +) | Perda esperada mediana |
+|---|---|---|---|
+| 2 | 27 | 0,65% | 0,14% |
+| 3 | 154 | 0,67% | 0,26% |
+| 4 | 258 | 1,27% | 0,35% |
+| 5 | 60 | 1,85% | 0,49% |
+| 6 | 4 | 1,45% | 1,59% |
+
+A nota 6 tem só 4 séries, todas da Usiminas: é um caso, não um padrão.
+
 ### Problemas de dados encontrados e corrigidos
 
 As conferências por setor e a análise dos erros do modelo revelaram problemas que o total escondia:
@@ -247,17 +306,29 @@ O pipeline imprime mais de 60 conferências a cada execução (somas, casos conh
 - **Composição da dívida:** as subcontas de moeda e debêntures são pouco confiáveis na CVM (Petrobras e Vale sem abertura; JBS com R$ 110,9 bi como "nacional"; Rumo sem debêntures) e não entram no modelo. Curto × longo prazo e arrendamentos são confiáveis.
 - **Páginas setoriais desde 2016:** os anos de 2010 a 2015 ficam fora das páginas setoriais e do Excel até a revisão manual dos grupos econômicos desses anos. O modelo de crédito usa esses anos, porque olha cada empresa e não somas por setor.
 
+**Das debêntures**
+
+- **Uma foto por dia:** o histórico gratuito da ANBIMA cobre só 5 dias úteis. O projeto guarda cada arquivo e acumula o histórico a partir de novembro de 2026.
+- **Taxas indicativas:** são a referência diária da ANBIMA, não negócios fechados. Papéis pouco negociados podem ter taxa desatualizada ou nenhuma taxa.
+- **LGD fixa de 60%:** premissa para dívida sem garantia real. Debêntures com garantia recuperam mais, e a perda esperada delas fica superestimada.
+- **Spread só nas DI+:** nas IPCA+ e prefixadas, o preço também cai quando os juros sobem, então o sinal usa só quedas fortes (abaixo de 70% do par). Títulos IPCA+ longos (Águas do Rio, CEEE-G) ainda podem aparecer por efeito de juros.
+- **PD de 12 meses para papéis de prazos diferentes:** num papel de 1 ano, a PD anual exagera o risco; num de 10 anos, o risco acumulado é maior do que a PD de um ano sugere.
+- **PD do grupo para controladas:** é a leitura do consolidado. Uma controlada pode ter risco próprio maior (dívida sem garantia da controladora) ou menor (concessão regulada).
+- **Ligação pelo nome:** o arquivo não traz CNPJ. 15% das séries ficam sem ligação, quase todas SPEs e subsidiárias sem registro na CVM.
+- **Debêntures reestruturadas** (Light, pós-recuperação) são negociadas abaixo do par pelos termos novos, não por risco novo.
+
 ---
 
 ## Tecnologia
 
 | Etapa | Ferramenta |
 |---|---|
-| Coleta e carga | Python (download dos arquivos da CVM e do Banco Central) |
+| Coleta e carga | Python (download dos arquivos da CVM, do Banco Central e da ANBIMA) |
 | Modelagem e conferências | DuckDB (SQL), com mais de 60 conferências automáticas a cada execução |
 | Modelo de crédito | Python (numpy): regressão logística com penalização, validação fora do período, escala de notas e faixas de ação |
-| Testes | pytest (105 testes) |
-| Visualização | Power BI (10 páginas) e relatório Excel gerado pelo pipeline |
+| Debêntures | Ligação por nome em camadas (normalização, abreviações e lista revisada), PD própria ou do grupo, spread × perda esperada |
+| Testes | pytest (170 testes) |
+| Visualização | Power BI (11 páginas) e relatório Excel gerado pelo pipeline |
 
 O pipeline completo é executado com um único comando, e uma atualização semanal agendada: baixa as fontes, recria as tabelas de análise, roda as conferências, reajusta o modelo de crédito e atualiza o painel e o relatório.
 
@@ -267,7 +338,7 @@ O pipeline completo é executado com um único comando, e uma atualização sema
 
 ## Próximos passos
 
-- **Debêntures (ANBIMA):** spread de cada emissão contra a perda esperada pela PD do modelo, cronograma de vencimentos por emissão e debêntures incentivadas como aproximação da exposição de pessoas físicas.
+- **Debêntures, segunda etapa:** spread das IPCA+ sobre a NTN-B de referência, histórico diário para medir se as divergências se resolvem a favor do modelo ou do mercado, cronograma de vencimentos por emissor e debêntures incentivadas.
 - **Recalibrar a PD** da faixa de 0,75% a 2,5% e testar o **atraso na entrega da DFP** como variável (Alliança e Estrela atrasaram a DFP antes do pedido).
 - **Páginas setoriais desde 2010**, depois da revisão dos grupos econômicos de 2010–2015.
 - **Juros e setores:** custo efetivo da dívida e cobertura de juros por setor ao longo dos ciclos da Selic.
