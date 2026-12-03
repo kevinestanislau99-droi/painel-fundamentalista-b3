@@ -50,10 +50,10 @@ Dos **15 pedidos de recuperação** de companhias abertas não financeiras entre
 Entre as 466 não financeiras com balanço entregue nos últimos 18 meses: **12** em Evitar / reduzir, **38** em Acompanhar de perto e **73** em Monitorar. Muitas das notas 7 são empresas pequenas, já reestruturadas e sem dívida negociável relevante. Com o filtro de porte do painel em médias e grandes (receita acima de R$ 500 milhões), sobram **2**, **14** e **36**: as que cabem numa carteira de crédito.
 
 **O mercado de debêntures concorda com o modelo.**
-O modelo foi feito só com balanços e eventos da CVM, sem nenhum preço. Mesmo assim, nas debêntures DI+ da ANBIMA (27/11/2026), o spread mediano sobe a cada nota: **DI + 0,65%** na nota 2, **0,67%** na 3, **1,27%** na 4 e **1,85%** na 5. A correlação de postos entre a PD e o spread é de **0,55** em 503 séries. Na nota 4, o mercado paga 1,27% ao ano para uma perda esperada de 0,35% (PD × LGD de 60%): o excedente paga liquidez, prazo e a incerteza do próprio modelo. As **18 debêntures** de emissoras que já estão em recuperação (Aeris, Casas Bahia, GPA, Braskem, Oncoclínicas, Raízen) eram de empresas que o modelo tinha nas notas 5 a 7, e hoje são negociadas entre **12% e 62% do par**.
+O modelo foi feito só com balanços e eventos da CVM, sem nenhum preço. Mesmo assim, nas debêntures da ANBIMA (01/12/2026), o spread mediano sobe com a nota. Nas **DI+**: **0,63%** na nota 2, **0,66%** na 3, **1,27%** na 4 e **1,81%** na 5, com correlação de postos de **0,56** entre a PD e o spread (503 séries). Nas **IPCA+**, com o spread medido sobre a NTN-B de referência: **0,23%**, **0,60%** e **1,18%** nas notas 2 a 4, com correlação de **0,50** (463 séries). Juntas, **0,53** em 966 séries, quase todo o mercado com PD. Na nota 4 das DI+, o mercado paga 1,27% ao ano para uma perda esperada de 0,35% (PD × LGD de 60%): o excedente paga liquidez, prazo e a incerteza do próprio modelo. As **18 debêntures** de emissoras que já estão em recuperação (Aeris, Casas Bahia, GPA, Braskem, Oncoclínicas, Raízen) eram de empresas que o modelo tinha nas notas 5 a 7, e hoje são negociadas entre **12% e 62% do par**.
 
 **Onde mercado e modelo discordam, está o trabalho do analista.**
-De 1.062 debêntures com PD, 96 têm algum sinal de atenção. Em **47**, o mercado vê um risco que o modelo não vê: empresas alavancadas (Aegea e Equipav, Simpar pela Vamos, Armac) pagam DI + 4% a 10% com nota 4, e CSN, Hapvida e Viveo são negociadas entre 49% e 71% do par. O padrão aponta os pontos cegos do modelo: dívida concentrada na holding, necessidade de refinanciamento e o atraso do balanço anual. No sentido contrário, em **19**, o modelo vê um risco que o mercado não paga: AXIA (Eletrobras), Comgás e Compass e Algar, com nota 5 e spread abaixo de DI + 1%. São utilities e infraestrutura regulada, cuja alavancagem estrutural o Z″ lê como fragilidade, e as PDs ficam entre 0,76% e 0,83%, logo acima do corte. Em **7**, o spread não cobre a perda esperada: Usiminas (nota 6) e Metrô SP, estatal com apoio do Estado que o modelo não enxerga.
+De 1.062 debêntures com PD, 124 têm algum sinal de atenção. Em **65**, o mercado vê um risco que o modelo não vê: empresas alavancadas pagam DI + 4% a 10% com nota 4 (Aegea e Equipav, Simpar pela Vamos, Armac), concessões pagam de 6,9% (Águas do Rio) a 8% (CSN Mineração) acima da NTN-B, e CSN, Hapvida e Viveo são negociadas entre 48% e 71% do par. O padrão aponta os pontos cegos do modelo: dívida concentrada na holding ou na concessão, necessidade de refinanciamento e o atraso do balanço anual. Em **15**, os dois concordam no risco alto sem que a empresa tenha pedido recuperação: Iguá (5,3% a 6% sobre a NTN-B), Giga Mais Fibra (até 9,7%), Highline, Norte Energia, CVC e IMC, todas na nota 5. No sentido contrário, em **19**, o modelo vê um risco que o mercado não paga: AXIA (Eletrobras), Comgás e Compass e Algar, com nota 5 e spread abaixo de DI + 1%. São utilities e infraestrutura regulada, cuja alavancagem estrutural o Z″ lê como fragilidade, e as PDs ficam entre 0,76% e 0,83%, logo acima do corte. Em **7**, o spread não cobre a perda esperada: Usiminas (nota 6) e Metrô SP, estatal com apoio do Estado que o modelo não enxerga.
 
 **O total da bolsa é concentrado.**
 Em 2025, as empresas não financeiras somaram **R$ 4,64 tri** de receita e margem líquida de **5,3%**. A Petrobras respondeu por **44%** do lucro, e as 10 maiores, por **79%**. Sem a Petrobras, a margem cai para **3,4%**. A margem da empresa mediana foi de **5,0%**.
@@ -117,6 +117,7 @@ O [relatório Excel](analise_setorial.xlsx) traz o resumo por setor e ano com as
 | CVM: IPE | Fatos relevantes e comunicados (para datar pedidos de recuperação judicial e extrajudicial, que são os eventos de default do modelo de crédito) |
 | Banco Central: SGS 433 | IPCA mensal (correção pela inflação) |
 | ANBIMA: mercado secundário de debêntures | Taxa indicativa, preço (PU e % do par) e duration de cerca de 1.260 debêntures por dia útil (DI+, % do DI, IPCA+, prefixadas) |
+| ANBIMA: mercado secundário de títulos públicos | Taxas indicativas das NTN-B (e demais títulos), usadas como referência livre de risco das debêntures IPCA+ |
 
 ### Cada grupo econômico contado uma vez
 
@@ -227,7 +228,9 @@ Uma palavra realmente diferente **impede** a ligação: Equatorial Piauí não �
 
 **PD própria ou do grupo.** Controladas que estão dentro do consolidado de outra empresa da base (Comgás na Cosan, Vamos na Simpar, RGE na CPFL) ficam fora do modelo, para a mesma dívida não contar duas vezes; o default delas já conta como evento do grupo. Para as debêntures dessas controladas vale a PD da controladora, subindo até 3 níveis na cadeia de controle e identificada em cada linha. Assim, **1.062 debêntures (84%) de 251 emissoras** têm PD: 648 com PD própria e 414 com a do grupo.
 
-**Spread e perda esperada.** Nas debêntures DI+, a taxa indicativa já é o spread de crédito sobre o DI. A perda esperada é a PD de 12 meses × LGD de **60%** (premissa de mercado para dívida sem garantia real, com recuperação de cerca de 40%). A diferença é o **spread excedente**: o que sobra para pagar liquidez, prazo e a incerteza do modelo.
+**Spread e perda esperada.** Nas debêntures **DI+**, a taxa indicativa já é o spread de crédito sobre o DI. Nas **IPCA+**, o spread é a taxa da debênture menos a taxa da **NTN-B de referência** que a própria ANBIMA indica para cada série, na mesma data (ou na mais recente anterior): as duas são juros reais, então a diferença é o prêmio de crédito acima do título público. Assim, **984 séries** têm spread (509 DI+ e 475 IPCA+). A perda esperada é a PD de 12 meses × LGD de **60%** (premissa de mercado para dívida sem garantia real, com recuperação de cerca de 40%). A diferença entre spread e perda esperada é o **spread excedente**: o que sobra para pagar liquidez, prazo e a incerteza do modelo.
+
+**Debêntures incentivadas.** As debêntures de infraestrutura da Lei 12.431 são **isentas de IR para pessoa física**, então o investidor aceita uma taxa menor do que a da NTN-B, que paga imposto. Vale, Petrobras, Suzano e Klabin chegam a ter spread **negativo** sobre a NTN-B. Como o arquivo diário não diz quais séries são incentivadas, e a maioria das IPCA+ é, nas IPCA+ só o spread **alto** vira sinal (pagar muito, mesmo com a isenção, é risco). Os sinais de spread **baixo** ficam só para as DI+.
 
 **Situação de hoje.** Uma emissora é tratada como "em default" quando tem uma recuperação judicial ou extrajudicial **aberta na data do arquivo da ANBIMA**, e não só na entrega do último balanço. Braskem, Casas Bahia e Aeris entregaram o balanço antes de pedir recuperação; o que vale para a decisão de hoje é a situação de hoje.
 
@@ -236,26 +239,27 @@ Uma palavra realmente diferente **impede** a ligação: Equatorial Piauí não �
 | Grau | Sinal | Regra | Debêntures |
 |---|---|---|---|
 | 1 | Em default | Emissora em recuperação hoje | 18 |
-| 2 | Mercado e modelo veem risco alto | Preço em estresse **e** nota 5 ou pior | 5 |
-| 3 | Mercado vê risco que o modelo não vê | Preço em estresse com nota 4 ou melhor | 47 |
+| 2 | Mercado e modelo veem risco alto | Estresse **e** nota 5 ou pior | 15 |
+| 3 | Mercado vê risco que o modelo não vê | Estresse com nota 4 ou melhor | 65 |
 | 4 | Spread não cobre a perda esperada | Spread DI+ menor que PD × LGD | 7 |
-| 5 | Modelo vê risco que o mercado não paga | Nota 5 ou pior e spread abaixo de DI + 1% | 19 |
+| 5 | Modelo vê risco que o mercado não paga | Nota 5 ou pior e spread DI+ abaixo de 1% | 19 |
 | — | PD desatualizada | Último balanço 2 anos ou mais atrás, sem controladora (incorporadas) | 18 |
-| — | Coerente | O resto | 948 |
+| — | Coerente | O resto | 920 |
 
-Preço em estresse: nas DI+ e % do DI, abaixo de **90% do par** ou spread a partir de **DI + 4%**; nas IPCA+ e prefixadas, abaixo de **70% do par**, porque o preço desses papéis também cai quando os juros sobem.
+Estresse: spread a partir de **4% ao ano** (DI+ ou IPCA+ sobre a NTN-B); nas DI+ e % do DI, também preço abaixo de **90% do par**. Nas IPCA+ com spread, o preço não entra, porque ele também cai quando os juros sobem: uma IPCA+ longa a 63% do par com spread normal é efeito de juros, não de crédito. Sem spread (prefixadas, IGP-M), só um preço abaixo de **70% do par** conta.
 
-**Spread mediano das DI+ por nota** (sem as emissoras em recuperação):
+**Spread mediano por nota** (sem as emissoras em recuperação):
 
-| Nota | Séries | Spread mediano (DI +) | Perda esperada mediana |
-|---|---|---|---|
-| 2 | 27 | 0,65% | 0,14% |
-| 3 | 154 | 0,67% | 0,26% |
-| 4 | 258 | 1,27% | 0,35% |
-| 5 | 60 | 1,85% | 0,49% |
-| 6 | 4 | 1,45% | 1,59% |
+| Nota | Séries DI+ | Spread DI+ | Séries IPCA+ | Spread IPCA+ (sobre a NTN-B) | Perda esperada mediana |
+|---|---|---|---|---|---|
+| 2 | 27 | 0,63% | 23 | 0,23% | 0,14% |
+| 3 | 154 | 0,66% | 203 | 0,60% | 0,24% a 0,26% |
+| 4 | 258 | 1,27% | 185 | 1,18% | 0,35% |
+| 5 | 60 | 1,81% | 50 | 0,99% | 0,46% a 0,49% |
+| 6 | 4 | 1,46% | — | — | 1,59% |
+| 7 | — | — | 2 | 3,12% | 3,35% |
 
-A nota 6 tem só 4 séries, todas da Usiminas: é um caso, não um padrão.
+As notas 6 e 7 têm só 4 e 2 séries (Usiminas e uma emissora): são casos, não padrões. Nas IPCA+, o spread fica abaixo do das DI+ porque muitas séries são incentivadas.
 
 ### Problemas de dados encontrados e corrigidos
 
@@ -311,7 +315,8 @@ O pipeline imprime mais de 60 conferências a cada execução (somas, casos conh
 - **Uma foto por dia:** o histórico gratuito da ANBIMA cobre só 5 dias úteis. O projeto guarda cada arquivo e acumula o histórico a partir de novembro de 2026.
 - **Taxas indicativas:** são a referência diária da ANBIMA, não negócios fechados. Papéis pouco negociados podem ter taxa desatualizada ou nenhuma taxa.
 - **LGD fixa de 60%:** premissa para dívida sem garantia real. Debêntures com garantia recuperam mais, e a perda esperada delas fica superestimada.
-- **Spread só nas DI+:** nas IPCA+ e prefixadas, o preço também cai quando os juros sobem, então o sinal usa só quedas fortes (abaixo de 70% do par). Títulos IPCA+ longos (Águas do Rio, CEEE-G) ainda podem aparecer por efeito de juros.
+- **Incentivadas não identificadas:** o arquivo diário não diz quais IPCA+ são isentas de IR. Nelas, o spread sobre a NTN-B subestima o prêmio de crédito, e os sinais de spread baixo não são usados.
+- **Prefixadas e IGP-M sem spread:** só o preço (abaixo de 70% do par) gera sinal.
 - **PD de 12 meses para papéis de prazos diferentes:** num papel de 1 ano, a PD anual exagera o risco; num de 10 anos, o risco acumulado é maior do que a PD de um ano sugere.
 - **PD do grupo para controladas:** é a leitura do consolidado. Uma controlada pode ter risco próprio maior (dívida sem garantia da controladora) ou menor (concessão regulada).
 - **Ligação pelo nome:** o arquivo não traz CNPJ. 15% das séries ficam sem ligação, quase todas SPEs e subsidiárias sem registro na CVM.
@@ -326,8 +331,8 @@ O pipeline imprime mais de 60 conferências a cada execução (somas, casos conh
 | Coleta e carga | Python (download dos arquivos da CVM, do Banco Central e da ANBIMA) |
 | Modelagem e conferências | DuckDB (SQL), com mais de 60 conferências automáticas a cada execução |
 | Modelo de crédito | Python (numpy): regressão logística com penalização, validação fora do período, escala de notas e faixas de ação |
-| Debêntures | Ligação por nome em camadas (normalização, abreviações e lista revisada), PD própria ou do grupo, spread × perda esperada |
-| Testes | pytest (170 testes) |
+| Debêntures | Ligação por nome em camadas (normalização, abreviações e lista revisada), PD própria ou do grupo, spread DI+ e IPCA+ (sobre a NTN-B) × perda esperada |
+| Testes | pytest (182 testes) |
 | Visualização | Power BI (11 páginas) e relatório Excel gerado pelo pipeline |
 
 O pipeline completo é executado com um único comando, e uma atualização semanal agendada: baixa as fontes, recria as tabelas de análise, roda as conferências, reajusta o modelo de crédito e atualiza o painel e o relatório.
@@ -338,7 +343,7 @@ O pipeline completo é executado com um único comando, e uma atualização sema
 
 ## Próximos passos
 
-- **Debêntures, segunda etapa:** spread das IPCA+ sobre a NTN-B de referência, histórico diário para medir se as divergências se resolvem a favor do modelo ou do mercado, cronograma de vencimentos por emissor e debêntures incentivadas.
+- **Debêntures, próximas etapas:** identificar as incentivadas pelo cadastro da ANBIMA (e medir o desconto da isenção), histórico diário para ver se as divergências se resolvem a favor do modelo ou do mercado, e cronograma de vencimentos por emissor.
 - **Recalibrar a PD** da faixa de 0,75% a 2,5% e testar o **atraso na entrega da DFP** como variável (Alliança e Estrela atrasaram a DFP antes do pedido).
 - **Páginas setoriais desde 2010**, depois da revisão dos grupos econômicos de 2010–2015.
 - **Juros e setores:** custo efetivo da dívida e cobertura de juros por setor ao longo dos ciclos da Selic.
