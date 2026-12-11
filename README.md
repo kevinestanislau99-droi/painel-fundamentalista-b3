@@ -30,6 +30,7 @@ um relatório Excel mostram o resultado.
 | **Esta debênture paga o risco que carrega? Onde o mercado e o modelo discordam?** | **Debêntures** |
 | Quais setores estão mais alavancados ? | Endividamento e Risco |
 | **Quanto as empresas pagam pela dívida, e quem fica apertado quando a Selic sobe?** | **Juros e Setores** |
+| **Quais empresas têm, ao mesmo tempo, negócio bom e crédito sólido? E quais evitar?** | **Screener** |
 | Que empresas mostram sinais de risco de crédito antes de pedir recuperação judicial? | Risco de Crédito · Endividamento e Risco · Recuperação Judicial |
 | Quanto as empresas rendem sobre o capital dos sócios, e quanto do lucro vira caixa? | Rentabilidade e Caixa |
 | O crescimento da receita é das empresas ou da entrada de novas empresas na bolsa (IPOs)? | Crescimento |
@@ -55,6 +56,12 @@ O modelo foi feito só com balanços e eventos da CVM, sem nenhum preço. Mesmo 
 
 **Onde mercado e modelo discordam, está o trabalho do analista.**
 De 1.062 debêntures com PD, 124 têm algum sinal de atenção. Em **65**, o mercado vê um risco que o modelo não vê: empresas alavancadas pagam DI + 4% a 10% com nota 4 (Aegea e Equipav, Simpar pela Vamos, Armac), concessões pagam de 7% (Águas do Rio) a 8% (CSN Mineração) acima da NTN-B, e CSN, Hapvida e Viveo são negociadas entre 48% e 71% do par. O padrão aponta os pontos cegos do modelo: dívida concentrada na holding ou na concessão, necessidade de refinanciamento e o atraso do balanço anual. Em **15**, os dois concordam no risco alto sem que a empresa tenha pedido recuperação: Iguá (5,4% a 6,1% sobre a NTN-B), Giga Mais Fibra (até 9,3%), Highline, Norte Energia, CVC e IMC, todas na nota 5. No sentido contrário, em **26**, o spread **não cobre a perda esperada calibrada**: AXIA (Eletrobras), Comgás, Compass e Algar pagam DI + 0,5% a 0,9% com nota 5, cuja perda esperada é de 1,21% ao ano. São utilities e infraestrutura regulada, cuja alavancagem estrutural o Z″ lê como fragilidade, e o mercado precifica a receita regulada e o porte. Completam a lista Usiminas (nota 6) e Metrô SP, estatal com apoio do Estado que o modelo não enxerga.
+
+**O screener separa negócio e crédito, e os dois juntos enxergam mais que a nota.**
+Cada empresa recebe dois placares de 0 a 6: **qualidade do negócio** (ROE acima da Selic do mesmo ano, caixa acima do lucro e resiliência na Selic alta) e **solidez do crédito** (nota do modelo, dívida líquida/EBITDA e cobertura de juros). Entre as 311 médias e grandes não financeiras com balanço de 2025 (janela de 6 anos): **104 Candidatas** (as duas notas altas), 43 com negócio bom e dívida apertada, 46 com crédito sólido e negócio fraco, **99 em Evitar** e 19 em recuperação. No topo, com 12 de 12 pontos: WEG, TOTVS, Santos Brasil, Rodovias das Colinas, BradSaúde, J. Macedo, Metisa, Electro Aço Altona e CSU Digital. Das 10 médias e grandes que pediram recuperação **depois** do balanço de 2025, **7 estavam só em Monitorar** no rating (nota 5), e o screener punha **6 dessas 7 em Evitar** (a Raízen ficou em "negócio bom, dívida apertada"); nenhuma era Candidata. O caso mais claro é a **Casas Bahia**: saiu da recuperação extrajudicial de 2024 (encerrada em abril de 2025, pela regra de 12 meses), teve nota 5 no balanço de 2025 e **zero de qualidade** no screener, e pediu recuperação judicial em agosto de 2026.
+
+**Na Selic alta, o que piora é o custo, não a alavancagem.**
+Comparando cada empresa com ela mesma nos dois regimes de juros (Selic média ≥ 10% contra ≤ 7%, sem 2020), em 341 empresas com pelo menos dois anos em cada: o ROE mediano cai de **9,6% para 8,1%**, a cobertura de juros de **1,64x para 1,25x** e o custo da dívida pago em caixa sobe de **6,3% para 9,1%**, enquanto a dívida líquida/EBITDA fica igual (**1,68x** e **1,69x**). As empresas não se endividaram mais; a mesma dívida ficou mais cara.
 
 **A Selic chega à dívida das empresas com atraso e só em parte.**
 O custo da dívida é medido em faixa: o **piso** são os juros pagos em caixa (DFC) e o **teto** é a despesa financeira da DRE, os dois sobre a dívida bruta média. Na mediana das empresas, o piso foi de **5,3% em 2021** para **10,0% em 2025**, enquanto a Selic média foi de 4,4% para 14,3%; o teto foi de 13,8% para 17,9%. Na queda anterior, a Selic caiu de 14,1% (2016) para 2,8% (2020) e o piso só de 8,7% para 4,9%. Boa parte da dívida é pré-fixada, em IPCA, do BNDES ou em dólar, e o choque demora a chegar aos balanços. Mesmo assim, a cobertura de juros agregada caiu de **2,12x (2021)** para **1,30x (2025)**, e a parcela de empresas cujo EBIT não paga a despesa financeira subiu de **39%** para **47,5%**.
@@ -91,7 +98,7 @@ O ROE agregado das financeiras ficou entre **10,6% (2020, pandemia)** e **16,5% 
 | ![Rentabilidade e Caixa](imagens/rentabilidade_caixa.png) **Rentabilidade e Caixa** | ![Bancos e Financeiras](imagens/bancos_financeiras.png) **Bancos e Financeiras** |
 | ![Recuperação Judicial](imagens/recuperacao_judicial.png) **Recuperação Judicial** | ![Resultados Trimestrais](imagens/resultados_trimestrais.png) **Resultados Trimestrais** |
 | ![Debêntures](imagens/debentures.png) **Debêntures** | ![Juros e Setores](imagens/juros_setores.png) **Juros e Setores** |
-| ![Ficha da Empresa](imagens/ficha_empresa.png) **Ficha da Empresa** | |
+| ![Screener](imagens/screener.png) **Screener** | ![Ficha da Empresa](imagens/ficha_empresa.png) **Ficha da Empresa** |
 
 ## Páginas do painel
 
@@ -108,6 +115,7 @@ O ROE agregado das financeiras ficou entre **10,6% (2020, pandemia)** e **16,5% 
 | Bancos e Financeiras | Lucro, ROE agregado e mediano, e as 10 financeiras com maior lucro |
 | **Risco de Crédito** | Lista de acompanhamento de hoje por faixa de ação, com PD, motivo, dívida vencendo em 12 meses e porte; escala de notas (PD prevista × taxa observada, com intervalo de 95%); acertos e erros dos pedidos dos últimos 18 meses, com o tempo em alerta antes do pedido |
 | **Juros e Setores** | Faixa do custo da dívida (piso pelos juros pagos, teto pela despesa financeira) contra a Selic, por ano e setor; cobertura de juros mediana por setor entre dois anos escolhidos (ciclo de queda 2016 → 2021 e de alta 2021 → 2025) |
+| **Screener** | Qualidade do negócio × solidez do crédito: matriz de 0 a 6 pontos com os quatro quadrantes, janela de 4, 6 ou 10 anos, filtros de porte e setor, e a tabela com os pontos de cada critério; empresas com recuperação aberta hoje marcadas à parte |
 | **Debêntures** | O mercado concorda com o modelo? Spread DI+ mediano × perda esperada por nota; debêntures com sinal de atenção, do mais grave ao menos grave, com PD, spread, preço (% do par), prazo e situação de recuperação hoje |
 
 O [relatório Excel](analise_setorial.xlsx) traz o resumo por setor e ano com as mesmas regras do painel, a base por empresa e um dicionário de colunas.
@@ -303,6 +311,29 @@ O custo verdadeiro fica entre os dois. A linha de juros pagos tem dezenas de nom
 | Transporte e Logística | 0,8x → 1,0x | 1,0x → 1,2x | 4,5% → 8,1% |
 | **Todas** | 0,6x → 1,6x | 1,6x → 1,1x | 5,3% → 10,0% |
 
+### Screener de qualidade × solidez
+
+**Pergunta.** Entre as empresas não financeiras, quais combinam negócio bom e crédito sólido, e quais têm uma coisa sem a outra?
+
+Dois placares de 0 a 6, com três critérios de 0 a 2 pontos cada, calculados no último balanço completo (2025):
+
+| Placar | Critério | 2 pontos | 1 ponto | 0 ponto |
+|---|---|---|---|---|
+| **Qualidade** | Rentabilidade: ROE acima da Selic **do mesmo ano** | em ≥ 2/3 dos anos da janela | em ≥ 1/3 | menos |
+| | Qualidade do lucro: caixa operacional ÷ lucro (mediana da janela) | ≥ 1 | ≥ 0,5 | abaixo, ou prejuízo na maioria dos anos |
+| | Resiliência: ROE mediano na Selic alta − na baixa | ≥ 0 | até −5 p.p. | pior que −5 p.p. |
+| **Solidez** | Nota do modelo de crédito | 1 a 3 | 4 | 5 a 7 |
+| | Dívida líquida/EBITDA | ≤ 2x, ou caixa líquido | ≤ 3,5x | acima, ou EBITDA ≤ 0 |
+| | Cobertura de juros (EBIT ÷ despesa financeira) | ≥ 2,3x, ou sem despesa financeira | ≥ 1x | abaixo |
+
+**Quadrantes**, com corte em 4 pontos em cada placar: **Candidata** (os dois altos), **Negócio bom, dívida apertada**, **Crédito sólido, negócio fraco** e **Evitar**. Quem tem recuperação judicial ou extrajudicial **aberta hoje** vai para **Em recuperação**, mesmo que o pedido seja posterior ao último balanço; a origem fica registrada ("no balanço", "pedido após o balanço" ou "em andamento desde antes do balanço").
+
+**Janela de 4, 6 ou 10 anos** para rentabilidade e lucro (mínimo de 3, 4 e 7 anos com dado). A padrão é 6 (2020–2025): pega o fim do juro baixo e todo o ciclo de alta de 2022–2025. A de 10 anos inclui o ciclo de 2016–2017, mas deixa de fora as empresas com IPO recente.
+
+**Regimes de juros.** Selic média do ano ≥ 10% é regime alto e ≤ 7% é baixo; os anos intermediários não entram na comparação. **2020 fica fora** por ser atípico (pandemia: lucros e juros fora do padrão). A comparação exige pelo menos 2 anos com ROE em cada regime; sem isso, a resiliência fica **neutra** (1 ponto), para não punir nem premiar quem não tem histórico.
+
+**Dados sem leitura não punem.** ROE com patrimônio líquido abaixo de 5% do ativo não tem leitura (o ROE explode com PL pequeno): a rentabilidade passa a ser julgada pela margem, com no máximo 1 ponto, e o valor original fica guardado. Quando o EBITDA aproximado não pode ser calculado (conta ausente no balanço), o critério de dívida fica neutro; EBITDA zero ou negativo com dívida continua com 0. O diagnóstico mostrou 23 empresas no primeiro caso, entre elas CEG (Gás do Rio), Rota do Oeste e Celeo Redes, com lucro e cobertura acima de 1,5x, e 22 no segundo, quase todas com prejuízo.
+
 ### Problemas de dados encontrados e corrigidos
 
 As conferências por setor e a análise dos erros do modelo revelaram problemas que o total escondia:
@@ -364,6 +395,13 @@ O pipeline imprime mais de 60 conferências a cada execução (somas, casos conh
 - **Ligação pelo nome:** o arquivo não traz CNPJ. 15% das séries ficam sem ligação, quase todas SPEs e subsidiárias sem registro na CVM.
 - **Debêntures reestruturadas** (Light, pós-recuperação) são negociadas abaixo do par pelos termos novos, não por risco novo.
 
+**Do screener**
+
+- **Pesos iguais e cortes escolhidos:** os critérios valem o mesmo e os cortes (2/3 dos anos, 2x de dívida, 2,3x de cobertura) são de mercado, não estimados. O screener é uma triagem para o analista, não um segundo modelo de PD.
+- **Sem validação fora do período:** diferente do modelo de crédito, o screener foi montado com os dados de hoje. A leitura dos pedidos de 2026 é indicativa, não uma prova.
+- **Poucos anos de Selic baixa:** só 2018, 2019 e 2021 entram como regime baixo. Empresas com IPO depois de 2020 ficam com a resiliência neutra.
+- **Muitas Candidatas:** um terço das médias e grandes. Para uma carteira, a ordem pela pontuação total importa mais que o quadrante.
+
 **Dos juros e setores**
 
 - **Faixa, não ponto:** nenhuma das duas medidas é o custo exato da dívida. O piso subestima e o teto superestima, pelos motivos da seção de método.
@@ -383,10 +421,11 @@ O pipeline imprime mais de 60 conferências a cada execução (somas, casos conh
 | Modelo de crédito | Python (numpy): regressão logística com penalização, validação fora do período, escala de notas com PD calibrada e faixas de ação |
 | Debêntures | Ligação por nome em camadas (normalização, abreviações e lista revisada), PD própria ou do grupo, spread DI+ e IPCA+ (sobre a NTN-B) × perda esperada |
 | Juros e setores | Custo da dívida em faixa (juros pagos da DFC e despesa financeira da DRE) contra a Selic do Banco Central, por setor e ciclo |
-| Testes | pytest (216 testes) |
-| Visualização | Power BI (12 páginas) e relatório Excel gerado pelo pipeline |
+| Screener | Dois placares (qualidade do negócio e solidez do crédito) com janelas de 4, 6 e 10 anos e comparação de cada empresa na Selic alta × baixa |
+| Testes | pytest (234 testes) |
+| Visualização | Power BI (13 páginas) e relatório Excel gerado pelo pipeline |
 
-O pipeline completo é executado com um único comando, e uma atualização semanal agendada: baixa as fontes, recria as tabelas de análise, roda as conferências, reajusta o modelo de crédito, mede o custo da dívida contra a Selic, compara com o mercado de debêntures e atualiza o painel e o relatório. Uma coleta diária guarda os preços da ANBIMA, que só ficam disponíveis por 5 dias úteis.
+O pipeline completo é executado com um único comando, e uma atualização semanal agendada: baixa as fontes, recria as tabelas de análise, roda as conferências, reajusta o modelo de crédito, mede o custo da dívida contra a Selic, recalcula o screener, compara com o mercado de debêntures e atualiza o painel e o relatório. Uma coleta diária guarda os preços da ANBIMA, que só ficam disponíveis por 5 dias úteis.
 
 **O código-fonte está em repositório privado** e pode ser apresentado mediante solicitação.
 
@@ -398,7 +437,8 @@ O pipeline completo é executado com um único comando, e uma atualização sema
 - **PD que varia com o ciclo (point-in-time):** ajustar a PD pela Selic e pelo PIB, já carregados, para captar o aumento do risco da nota 5 nos anos de juros altos; e testar o **atraso na entrega da DFP** como variável (Alliança e Estrela atrasaram a DFP antes do pedido).
 - **Páginas setoriais desde 2010**, depois da revisão dos grupos econômicos de 2010–2015.
 - **Empresas × economia:** crescimento real das empresas comparado ao do PIB.
-- **Screener de qualidade e risco:** filtros combinando ROE estável, caixa acima do lucro, dívida baixa e a nota de crédito.
+- **Ficha de crédito da empresa:** uma página por empresa com nota, PD, critérios do screener, debêntures e os indicadores na Selic alta × baixa lado a lado.
+- **Monitoramento semanal:** o que mudou desde a última atualização (notas, quadrantes, pedidos de recuperação e spreads).
 - **Valuation:** cotações históricas da B3 para P/L, EV/EBITDA e dividend yield, cruzadas com o rating.
 
 ---
